@@ -1,0 +1,56 @@
+{
+  "nodes": [
+    "Residorm",
+    "Muhendislik",
+    "Egitim",
+    "Hastane",
+    "AVM",
+    "Otogar",
+    "Stadyum"
+  ],
+  "edges": {
+    "Residorm": [
+      { "node": "Egitim", "weight": 0.545 },
+      { "node": "Muhendislik", "weight": 0.936 }
+    ],
+    "Muhendislik": [
+      { "node": "Residorm", "weight": 0.936 },
+      { "node": "Egitim", "weight": 0.459 },
+      { "node": "Hastane", "weight": 0.846 }
+    ],
+    "Egitim": [
+      { "node": "Muhendislik", "weight": 0.459 },
+      { "node": "Residorm", "weight": 0.545 },
+      { "node": "Hastane", "weight": 0.6 }
+    ],
+    "Hastane": [
+      { "node": "Muhendislik", "weight": 0.846 },
+      { "node": "Egitim", "weight": 0.6 },
+      { "node": "AVM", "weight": 3.106 },
+      { "node": "Stadyum", "weight": 5.363 }
+    ],
+    "AVM": [
+      { "node": "Hastane", "weight": 3.106 },
+      { "node": "Otogar", "weight": 1.576 },
+      { "node": "Stadyum", "weight": 2.339 }
+    ],
+    "Otogar": [
+      { "node": "AVM", "weight": 1.576 },
+      { "node": "Stadyum", "weight": 2.314 }
+    ],
+    "Stadyum": [
+      { "node": "Otogar", "weight": 2.314 },
+      { "node": "AVM", "weight": 2.339 },
+      { "node": "Hastane", "weight": 5.363 }
+    ]
+  },
+  "coordinates": {
+    "Residorm": [37.170105502880894, 28.376674739163096],
+    "Muhendislik": [37.16170452664207, 28.376085483341512],
+    "Egitim": [37.165580216166326, 28.37430065581853],
+    "Hastane": [37.1651213201413, 28.367556823281408],
+    "AVM": [37.19297291829318, 28.3702499656117],
+    "Otogar": [37.19417254111915, 28.35252374399975],
+    "Stadyum": [37.213218067086785, 28.363061717564214]
+  }
+}
